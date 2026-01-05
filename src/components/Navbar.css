@@ -1,0 +1,88 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height);
+    z-index: 1000;
+    transition: background-color var(--transition-base), backdrop-filter var(--transition-base), padding var(--transition-base);
+    display: flex;
+    align-items: center;
+}
+
+.navbar.scrolled {
+    background-color: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--color-surface-hover);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo-link {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    text-decoration: none;
+    gap: var(--spacing-3);
+}
+
+.navbar-logo-img {
+    height: 50px;
+    /* Adjusted height for visibility */
+    width: auto;
+    object-fit: contain;
+    transition: transform var(--transition-base);
+}
+
+.navbar-logo-img:hover {
+    transform: scale(1.05);
+}
+
+.navbar-logo-text {
+    font-family: var(--font-family-display);
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    /* Or remove if user strictly wants lowercase */
+}
+
+.navbar-links {
+    display: flex;
+    gap: var(--spacing-8);
+    align-items: center;
+}
+
+.navbar-links a {
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    opacity: 0.8;
+}
+
+.navbar-links a:hover {
+    opacity: 1;
+    color: var(--color-accent);
+}
+
+.navbar-btn {
+    padding: var(--spacing-2) var(--spacing-6);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    color: var(--color-accent);
+    transition: all var(--transition-fast);
+}
+
+.navbar-btn:hover {
+    background-color: #333;
+    /* Grey background on hover */
+    border-color: #333;
+    color: black;
+}
